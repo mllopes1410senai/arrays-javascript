@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>18- Remover Participante</title>
+
+        <script>
+            var participantes = ['João', 'Marina', 'Carlos', 'Patrícia']
+            console.log('A lista inicial é: ' + participantes)
+
+            resposta = participantes.includes('Carlos')
+            posicao = 0
+            if (resposta == true){
+                for (participante of participantes){
+                    if (participante == 'Carlos'){
+                        break
+                }
+                else{
+                    posicao += 1
+                }
+            }
+        }
+            participantes.splice(posicao, 1)
+            console.log('A lista final é: ' + participantes)
+        </script>
+    </head>
+    <body>
+        
+    </body>
+</html>
